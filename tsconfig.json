@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+      // --- Temel Ayarlar ---
+      "module": "CommonJS",
+      "target": "ES2015",
+      "esModuleInterop": true,
+  
+      // --- Hata Engelleme Ayarları (En Önemlileri) ---
+  
+      // "Iterable" hatasını çözmek için kütüphaneleri belirtir
+      "lib": ["ES2015", "DOM"], 
+  
+      // Dışarıdaki (React) kütüphanelerdeki hataları kontrol etme
+      "skipLibCheck": true 
+    }
+  }
+  

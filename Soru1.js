@@ -1,0 +1,8 @@
+/* Soru 1: Jenerik Dizi Birleştirme */
+function mergeArrays(arr1, arr2) {
+    return [...arr1, ...arr2];
+}
+const numArr = [1, 2, 3];
+const strArr = ["a", "b", "c"];
+console.log(mergeArrays(numArr, strArr));
+// Beklenen Çıktı: [ 1, 2, 3, 'a', 'b', 'c' ]
